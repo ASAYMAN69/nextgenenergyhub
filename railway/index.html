@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Railway Crossing System - NextGen Energy Hub</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .hero-icon { font-size: 4rem; margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="../" class="logo">NextGen Energy</a>
+        <ul class="nav-links">
+            <li><a href="../">Home</a></li>
+            <li><a href="../piezo/">Piezo</a></li>
+            <li><a href="../solar/">Solar</a></li>
+            <li><a href=".">Railway</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <div class="hero-icon float">🚂</div>
+            <h1 class="fade-in">Automated Railway Crossing</h1>
+            <p class="subtitle fade-in fade-in-delay">Smart Safety Infrastructure</p>
+            <p class="fade-in fade-in-delay-2">Powered by renewable energy with ultrasonic detection from 1km away.</p>
+        </div>
+    </section>
+
+    <section class="hero-stats">
+        <div class="glass-card stat fade-in">
+            <span class="stat-number">1km</span>
+            <span class="stat-label">Detection Range</span>
+        </div>
+        <div class="glass-card stat fade-in fade-in-delay">
+            <span class="stat-number">99.06%</span>
+            <span class="stat-label">Ultrasonic Accuracy</span>
+        </div>
+        <div class="glass-card stat fade-in fade-in-delay-2">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Automated</span>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="fade-in">What Is It?</h2>
+        <div class="glass-card fade-in">
+            <p>The Automated Railway Crossing System demonstrates practical application of generated and stored energy in modern infrastructure. It integrates ultrasonic sensors, microcontrollers, and automated gate mechanisms to create a seamless safety barrier—reducing manual dependency while improving safety.</p>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="fade-in">How It Works</h2>
+        <div class="content-grid">
+            <div class="glass-card fade-in">
+                <span class="step-number">01</span>
+                <h3>Detection</h3>
+                <p>Ultrasonic sensor placed ~1km before crossing detects train approaching with 99.06% accuracy.</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay">
+                <span class="step-number">02</span>
+                <h3>Signal</h3>
+                <p>Signal sent to microcontroller which processes data and initiates safety protocol in milliseconds.</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay-2">
+                <span class="step-number">03</span>
+                <h3>Alerts</h3>
+                <p>LED warning lights flash red and buzzer sounds to warn pedestrians and vehicles.</p>
+            </div>
+            <div class="glass-card fade-in">
+                <span class="step-number">04</span>
+                <h3>Gate Closes</h3>
+                <p>Servo motors gradually close the railway gate, blocking road traffic safely.</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay">
+                <span class="step-number">05</span>
+                <h3>Train Passes</h3>
+                <p>System monitors until train completely passes through the crossing.</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay-2">
+                <span class="step-number">06</span>
+                <h3>Gate Reopens</h3>
+                <p>Gate automatically reopens, LED turns green, system returns to monitoring mode.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="fade-in">Technology</h2>
+        <div class="content-grid">
+            <div class="glass-card fade-in">
+                <h3>Ultrasonic Sensors</h3>
+                <p>High-precision sensors using sound waves to detect train presence from up to 1km.</p>
+                <p style="color: var(--secondary); margin-top: 0.5rem;">Accuracy: 99.06%</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay">
+                <h3>Arduino Microcontroller</h3>
+                <p>The brain processing sensor data and controlling automated responses.</p>
+                <p style="color: var(--secondary); margin-top: 0.5rem;">Response: &lt;1ms</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay-2">
+                <h3>Servo Motors</h3>
+                <p>Precision motors controlling smooth gate opening and closing.</p>
+                <p style="color: var(--secondary); margin-top: 0.5rem;">Torque: High-Capacity</p>
+            </div>
+            <div class="glass-card fade-in">
+                <h3>LED Indicators</h3>
+                <p>Red = danger/closed, Green = safe/open. Visible from 500m.</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay">
+                <h3>Buzzer System</h3>
+                <p>Audio alerts accompany visual warnings for complete safety.</p>
+                <p style="color: var(--secondary); margin-top: 0.5rem;">Volume: 100dB</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay-2">
+                <h3>IR Sensors (Optional)</h3>
+                <p>Additional infrared sensors for enhanced detection.</p>
+                <p style="color: var(--secondary); margin-top: 0.5rem;">IR Accuracy: 99.02%</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="fade-in">Safety Benefits</h2>
+        <div class="content-grid">
+            <div class="glass-card fade-in">
+                <h3>Eliminates Manual Dependency</h3>
+                <p>No human operators needed—consistent safety protocols every time.</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay">
+                <h3>Rapid Response</h3>
+                <p>Detection to closure in milliseconds—faster than humanly possible.</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay-2">
+                <h3>Obstacle Detection</h3>
+                <p>Detects obstacles trapped between gates when closed.</p>
+            </div>
+            <div class="glass-card fade-in">
+                <h3>24/7 Reliability</h3>
+                <p>Works continuously day and night in all weather conditions.</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay">
+                <h3>Multi-Modal Alerts</h3>
+                <p>Visual and audio alerts ensure everyone is warned.</p>
+            </div>
+            <div class="glass-card fade-in fade-in-delay-2">
+                <h3>Energy Efficient</h3>
+                <p>Can be powered by solar and piezoelectric renewable sources.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section fade-in">
+        <h2>Explore All Solutions</h2>
+        <p>Three integrated technologies creating a complete renewable energy ecosystem.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem;">
+            <a href="../piezo/" class="btn">Piezoelectric</a>
+            <a href="../solar/" class="btn">Solar</a>
+            <a href="../" class="btn">Back to Home</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 NextGen Energy Hub</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
